@@ -147,8 +147,39 @@ p > img {
 
 /* End Header */
 
+/* Large Devices */
+@media (min-width: 1200px) {
+    
+}
 
+/* Medium Devices */
+@media (min-width: 992px) and (max-width: 1199px) {
+    /* #logo-img {
+        background: url("Resources/kungfupanda.jpg");
+        width: 100px;
+        height: 100px;
+        margin: 5px 5px 5px 0;
+    } */
+}
 
+/* Small Devices */
+@media (min-width: 768px) and (max-width: 991px) {
+    
+}
+
+/* Extra Small Devices */
+@media (max-width: 767px) {
+    
+}
+
+#collapsible-nav a {
+    font-size: 1.2em;
+}
+
+#collapsible-nav a span {
+    font-size: 1em;
+    margin-right: 5px;
+}
 
 
 
